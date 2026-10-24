@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-label="Omar Abdo. Backend systems that keep working when parts of them fail.">
+  <text x="0" y="118" font-family="'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="124" letter-spacing="-6" fill="#0a0a0a">Omar Abdo<tspan fill="#ff4f00">.</tspan></text>
+  <line x1="0" y1="152" x2="960" y2="152" stroke="#0a0a0a" stroke-width="1.5"/>
+  <text x="0" y="186" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#3a3a3a">Backend systems that keep working when parts of them fail.</text>
+</svg>
